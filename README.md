@@ -59,7 +59,7 @@ Muse などへ取り込む際に付く定型の節（コネクタ検索の案内
 
 ## 関連スキル
 
-- [concept-driven-ux](https://github.com/TaigaShinohara/concept-driven-ux) — コンセプトを軸にしたUX設計の本体。コンセプトの読み取りと最終照合を連携できます。
+- [concept-driven-ux-skill](https://github.com/TaigaShinohara/concept-driven-ux-skill) — コンセプトを軸にしたUX設計の本体。コンセプトの読み取りと最終照合を連携できます。
 
 ## ライセンス
 
