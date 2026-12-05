@@ -135,6 +135,6 @@ description: モバイルアプリの初回オンボーディングを、コン�
 
 次のスキルは、利用できる環境にある場合だけ使う。なくても、このスキルとチェックリストだけで完結する。
 
-- [concept-driven-ux-improvement-skill](https://github.com/TaigaShinohara/concept-driven-ux)：コンセプトの読み取りと最終照合の連携。
+- [concept-driven-ux-improvement-skill](https://github.com/TaigaShinohara/concept-driven-ux-skill)：コンセプトの読み取りと最終照合の連携。
 - experience-balance-review-skill：全体のバランスとテンションカーブの審査。
 - design-independent-review-skill：設計成果物の独立した審査と差し戻し。
